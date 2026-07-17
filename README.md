@@ -60,25 +60,25 @@ Hand-Gesture-Control-System/
 ```
 ## Installation
 
-1. Clone the repository
+### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Hand-Gesture-Control-System.git
+git clone https://github.com/siddojigaripravalika/Hand-Gesture-Control-System.git
 ```
 
-2. Navigate to the project folder
+### Navigate to the project folder
 
 ```bash
 cd Hand-Gesture-Control-System
 ```
 
-3. Install the required libraries
+### Install the required libraries
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Run the application
+### Run the application
 
 ```bash
 python app.py
